@@ -1,0 +1,9 @@
+{
+    "lua.runtime.version": "Lua 5.1",
+    "lua.runtime.path": "D:/software/lua5.1/lua.exe",
+    "lua.diagnostics.globals": ["socket", "mime"],
+    "lua.workspace.library": [
+        "D:/software/lua5.1/lua",
+        "D:/software/lua5.1/clibs"
+    ]
+}

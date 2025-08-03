@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Lua",
+            "type": "lua",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${workspaceFolder}",
+            "path": "D:/software/lua5.1",
+            "luaexe": "D:/software/lua5.1/lua.exe",
+            "env": {
+                "LUA_CPATH": "D:/software/lua5.1/clibs/?.dll;",
+                "LUA_PATH": "D:/software/lua5.1/lua/?.lua;"
+            }
+        }
+    ]
+}
