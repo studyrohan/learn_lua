@@ -1,4 +1,11 @@
 -- Lua Socket TCP服务端示例
+
+-- 设置UTF-8编码输出
+io.output():setvbuf("no")
+if io.stdout then io.stdout:setvbuf("no") end
+if package.config:sub(1,1) == "\\" then -- Windows
+    os.execute("chcp 65001 > nul")
+end
 package.cpath = package.cpath .. ";D:/software/lua5.1/socket/?.dll"
 
 print("加载Lua Socket模块...")

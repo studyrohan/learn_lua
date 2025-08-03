@@ -1,10 +1,4 @@
 -- 网页访问和资源下载示例1
--- 设置模块搜索路径
-package.cpath = package.cpath .. ";D:/software/lua5.1/clibs/?.dll"
-package.path = package.path .. ';D:/software/lua5.1/lua/socket/?.lua'
--- 加载标准模块
-local socket = require("socket.core")
-local mime = require("mime.core")
 
 -- 设置UTF-8编码输出
 io.output():setvbuf("no")
@@ -12,8 +6,17 @@ if io.stdout then io.stdout:setvbuf("no") end
 if package.config:sub(1,1) == "\\" then -- Windows
     os.execute("chcp 65001 > nul")
 end
-local http = require("socket.http")
+-- 设置模块搜索路径
+package.path = package.path .. ";D:/software/lua5.1/lua/?.lua;D:/software/lua5.1/lua/socket/?.lua"
+-- package.cpath = package.cpath .. ";D:/software/lua5.1/clibs/?.dll"
+-- package.path = package.path .. ';D:/software/lua5.1/lua/socket/?.lua'
+-- 加载标准模块
+local socket = require("socket")
+local mime = require("mime")
+
+
 local ltn12 = require("ltn12")
+local http = require("http")
 
 -- 设置要访问的URL
 local url = "http://example.com"
